@@ -1,0 +1,2 @@
+[console_scripts]
+metaflux = metaflux.orchestrate:run_metaflux
